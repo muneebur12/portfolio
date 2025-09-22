@@ -32,11 +32,11 @@ const Home = () => {
             exit="hidden"
             className="max-w-sm xl:max-w-xl mx-auto xl:mx-0 mb-10 xl:mb-16"
           >
-          I'm a passionate Mern Stack developer with over 1 years of 
-          expertise who is committed to transforming ideas into dynamic,
-           well-functioning websites. With proficiency in HTML, CSS, Bootstrap, 
-           JavaScript, React Js , Node JS , MongoDb, MySQL and API integration.
-           My goal is to make products that are useful, meaningful, and functional
+                      I'm a dedicated Full Stack Developer with a strong background in both frontend 
+                      and backend technologies. I enjoy turning complex problems into intuitive, 
+                      user-friendly solutions. With a focus on clean code and performance, 
+                      I strive to build products that make a real impact.
+
           </motion.p>
 
           {/* btn */}

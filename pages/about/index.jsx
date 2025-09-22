@@ -50,12 +50,12 @@ export const aboutData = [
     title: "experience",
     info: [
       {
-        title: "Web Developer - Stallions Solutions",
-        stage: "2023 - 2023",
+        title: "Intern - Stallions Solutions",
+        stage: "2024 - 2024",
       },
       {
         title: "Intern - Apex Soft Tech",
-        stage: "2022 -2022",
+        stage: "2023 -2023",
       },
     ],
   },

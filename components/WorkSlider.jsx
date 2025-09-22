@@ -14,24 +14,25 @@ const workSlides = {
       images: [
         {
           title: "title",
-          path: "/Patient-detail.png",
-          link: "http://example.com",
+          path: "/restaurantly.png",
+          link: "https://restaurantly-blue.vercel.app/",
         },
         {
           title: "title",
-          path: "/EV-olution.png",
-          link: "https://ev-web-self.vercel.app/",
+          path: "/uber.png",
+          link: "/https://uber-dashboard-eta.vercel.app/",
         },
         {
           title: "title",
-          path: "/Patient-detail.png",
+          path: "/patient.png",
           link: "https://patient-app-blond.vercel.app/",
         },
         {
           title: "title",
-          path: "/thumb4.jpg",
-          link: "http://example.com",
+          path: "/dashboard.png",
+          link: "https://dashboard-woxf.vercel.app/",
         },
+        
       ],
     },
     {

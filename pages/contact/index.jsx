@@ -1,28 +1,35 @@
 import { motion } from "framer-motion";
 import { BsArrowRight } from "react-icons/bs";
-
+import emailjs from "emailjs-com";
 import { fadeIn } from "../../variants";
 import { useState } from "react";
 
 const Contact = () => {
   const [isLoading, setIsLoading] = useState(false);
 
-  const handleSubmit = (event) => {
-    event.preventDefault();
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    console.log("✅ handleSubmit called!"); 
     setIsLoading(true);
-
-    const myForm = event.target;
-    const formData = new FormData(myForm);
-
-    fetch("/", {
-      method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: new URLSearchParams(formData).toString(),
+    emailjs.sendForm(
+      process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID,
+      process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID,
+      e.target,
+      process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY
+    )
+    .then(() => {
+      alert("Message sent successfully!");
     })
-      .then(() => alert("Thank you. I will get back to you ASAP."))
-      .catch((error) => console.log(error))
-      .finally(() => setIsLoading(false));
-  };
+    .catch((err) => {
+      console.error("Email error:", err);
+      alert("Something went wrong. Please try again later.");
+    })
+    .finally(() => {
+      setIsLoading(false);
+      e.target.reset();
+    });
+    
+  }
 
   return (
     <div className="h-full bg-primary/30">
