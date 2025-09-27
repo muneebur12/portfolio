@@ -14,6 +14,11 @@ const workSlides = {
       images: [
         {
           title: "title",
+          path: "/blog.png",
+          link: "https://bloghub-n6do.vercel.app/",
+        },
+        {
+          title: "title",
           path: "/restaurantly.png",
           link: "https://restaurantly-blue.vercel.app/",
         },
@@ -24,13 +29,8 @@ const workSlides = {
         },
         {
           title: "title",
-          path: "/patient.png",
-          link: "https://patient-app-blond.vercel.app/",
-        },
-        {
-          title: "title",
-          path: "/dashboard.png",
-          link: "https://dashboard-woxf.vercel.app/",
+          path: "/razom.png",
+          link: "https://rezom.vercel.app/",
         },
         
       ],
@@ -39,23 +39,23 @@ const workSlides = {
       images: [
         {
           title: "title",
-          path: "/thumb4.jpg",
-          link: "http://example.com",
+          path: "/patient.png",
+          link: "https://patient-app-blond.vercel.app/",
         },
         {
           title: "title",
-          path: "/thumb1.jpg",
-          link: "http://example.com",
+          path: "/token.png",
+          link: "https://token-dashboard-orcin.vercel.app/",
         },
         {
           title: "title",
-          path: "/thumb2.jpg",
-          link: "http://example.com",
+          path: "/chamas.png",
+          link: "https://chamaz-update.vercel.app/",
         },
         {
           title: "title",
-          path: "/thumb3.jpg",
-          link: "http://example.com",
+          path: "/dashboard.png",
+          link: "https://dashboard-woxf.vercel.app/",
         },
       ],
     },
